@@ -1,0 +1,32 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start_use": "node use.js",
+    "start_in_Derictory": "node Derictjry/index.js",
+    "start_in_Derictory_by_1": "node Derictjry/index1.js",
+    "dev": "nodemon index.js",
+    "build": "dotenv -e .env.production -- node  Derictjry/index2.js",
+    "start_index2": "dotenv -e .env.development -- node  Derictjry/index2.js",
+    "deploy": "dotenv -e .env.domain -- node Derictjry/index2.js",
+    "dev_index2": "nodemon Derictjry/index2.js",
+    "dev_in_Derictory": "nodemon Derictjry/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test_in_Derictory": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Vlad",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "dotenv-cli": "^11.0.0",
+    "nodemon": "^3.1.11"
+  }
+}
